@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1088420792525",
+    "project_id": "patujupdf",
+    "storage_bucket": "patujupdf.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1088420792525:android:aa444ae9361a2ccf89c184",
+        "android_client_info": {
+          "package_name": "com.stellaridea.patujupdf"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1088420792525-3f30lb54gq7t2ddrt39jb33if58hke6j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.stellaridea.patujupdf",
+            "certificate_hash": "9a005201f497df10179c899479a4c8534e2926fd"
+          }
+        },
+        {
+          "client_id": "1088420792525-4bhqdt6grgn6j50jf7n24l90d70fv0iu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvCM_LB15rHS8u6NzmENsFehJsyKlfdzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1088420792525-4bhqdt6grgn6j50jf7n24l90d70fv0iu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
